@@ -1,6 +1,4 @@
-import React from 'react'
 import { getProduct } from '../data/products'
-import { Link } from 'react-router-dom';
 import { ProductCard } from '../components/ProductCard';
 export const Home = () => {
   const products = getProduct();
@@ -16,7 +14,7 @@ export const Home = () => {
         <h2 className='page-title'>Our Products</h2>
         <div className="product-grid">
           {products.map((product) => (
-            <ProductCard product={product}  key={product.id}/>
+            <ProductCard product={product} key={product.id} />
           ))}
         </div>
       </div>
